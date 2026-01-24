@@ -7,9 +7,9 @@ public class ArrayListLoop {
       // Add code here.
       int [] numbers = {23,45,32,65,22,99,1};
 
-      int max = numbers[99];
+      int max = numbers[0];
 
-      int min = numbers[1];
+      int min = numbers[0];
 
       int sum = 0;
 
